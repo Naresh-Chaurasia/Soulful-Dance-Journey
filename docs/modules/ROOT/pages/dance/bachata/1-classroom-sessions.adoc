@@ -78,7 +78,7 @@
   <div class="session-tag">Partner Work</div>
   <div class="session-moves">
     <span class="session-move">Basic + 180° Rotation</span>
-    <span class="session-move">Bachata Turns</span>
+
     <span class="session-move">Wrap / Pretzel</span>
     <span class="session-move">Hair Comb / Caricia</span>
     <span class="session-move">Hammer Lock</span>
@@ -93,7 +93,6 @@
     <span class="session-move">Switching Places</span>
     <span class="session-move">Neck Roll</span>
     <span class="session-move">Hip Roll</span>
-    <span class="session-move">Kentucky / Pretzel / Wrap</span>
   </div>
 </div>
 
@@ -135,25 +134,26 @@
 
     <span class="session-move"><b>Interrupt and 180° Routine</b>: Interrupt on 1234 and 5678, 180° turns including basics</span>
 
-    <span class="session-move"><b>Cross Hand and Hammerlocks Routine</b>: Simple Cross Hand, Leader Turn into Cross Hand, and Hammerlock</span>
+    <span class="session-move"><b>Cross Hand and Hammerlocks Routine</b>: 
+    <br/> 
+    Simple Cross Hand, Leader Turn into Cross Hand, and Hammerlock</span>
 
-    <span class="session-move"><b>Hair Comb, Neck Roll, and Hip Rolls</b>: Hair Comb for Follower and Leader, Neck Roll for Follower and Leader, <br/>Hip Rolls for Follower and Leader</span>
+    <span class="session-move"><b>Hair Comb, Neck Roll, and Hip Rolls</b>: 
+    <br/>
+    Hair Comb for Follower and Leader, Neck Roll for Follower and Leader, <br/>Hip Rolls for Follower and Leader</span>
 
   </div>
-
-
 
 
 </div>
 
 
   <div class="session-card">
-  <h3>Session 8 - Intermediate Routine</h3>
+  <h3>Session 8 - Pretzel Interrupt & Come and Go</h3>
   <div class="session-tag">Routines</div>
   <div class="session-moves">
-
-    <span class="session-move">Intermediate Routine</span>
-
+    <span class="session-move">Pretzel Interrupt</span>
+    <span class="session-move">Come and Go</span>
   </div>
 
 
@@ -175,7 +175,7 @@
     <span class="session-move">Side and Front Basic</span>
     <span class="session-move">In Place Basic</span>
     <span class="session-move">Side Tap</span>
-    <span class="session-move">Sweep at 2</span>
+    <span class="session-move">Sweep at 2 & 5</span>
     <span class="session-move">Inside Turns</span>
     <span class="session-move">Box Step</span>
   </div>
