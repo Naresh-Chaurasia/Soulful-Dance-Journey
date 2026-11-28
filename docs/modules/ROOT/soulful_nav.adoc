@@ -8,6 +8,7 @@
 * xref:dance/bachata/5-classroom-revision.adoc[5. Classroom Revision]
 * xref:dance/bachata/6-tips.adoc[6. Tips]
 * xref:dance/bachata/bachata-course.adoc[bachata-course]
+* xref:dance/bachata/bachata-history.adoc[Bachata History]
 
 
 

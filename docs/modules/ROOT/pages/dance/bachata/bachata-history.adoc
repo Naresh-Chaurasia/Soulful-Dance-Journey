@@ -1,0 +1,144 @@
+= A Brief History of Bachata
+:description: A short history of bachata, from the Dominican Republic to the world's dance floors.
+
+_Modern Bachata for Beginners_
+
+
+
+image::bachata/bachata-title.jpg[Two musicians playing guitar on a colourful street,width=100%]
+
+== Origins
+_1960s, Dominican Republic_
+
+[cols="3a,2a",frame=none,grid=none]
+|===
+|
+Bachata began in the poor, rural neighbourhoods of the Dominican Republic.
+
+[NOTE]
+====
+Grew out of Latin American _bolero_ and _son_, blended with local guitar traditions.
+====
+
+[NOTE]
+====
+Music of heartbreak, longing, and everyday struggle.
+====
+
+[NOTE]
+====
+Played by working-class musicians in small bars and _colmados_.
+====
+
+[NOTE]
+====
+The word "bachata" originally meant an informal party or gathering, not the music itself.
+====
+|
+image::bachata-origins.jpg[Musicians playing outside a colmado,width=100%]
+|===
+
+== Stigma and Survival
+_1960s-1980s_
+
+[cols="2a,3a",frame=none,grid=none]
+|===
+|
+image::bachata-stigma.jpg[A radio host at the microphone,width=100%]
+|
+Because of its lower-class roots and raw, emotional, often bawdy lyrics, bachata was looked down on by the Dominican elite and kept off mainstream radio and TV.
+
+Pioneers who kept the genre alive:
+
+[cols="1",grid=rows]
+!===
+! José Manuel Calderón
+! Luis Segura
+! Leonardo Paniagua
+! Blas Durán
+!===
+|===
+
+== Rise to the Mainstream
+_1980s-2000s_
+
+[cols="1,4",options="header"]
+|===
+| Era | What happened
+
+| 1980s-90s
+| Radio play and cassette sales widened the audience. Luis Vargas and Antony Santos brought a more polished, upbeat sound.
+
+| 1990
+| Juan Luis Guerra's album _Bachata Rosa_ won a Grammy and brought the genre international attention.
+
+| 2000s
+| Aventura (Bronx, New York) fused bachata with R&B and hip-hop, launching _urban bachata_.
+
+| Global stars
+| Lead singer Romeo Santos became the genre's biggest global star, followed by Xtreme and Prince Royce.
+|===
+
+== The Dance Evolves
+
+[cols="3a,2a",frame=none,grid=none]
+|===
+|
+The original dance was simple: a basic four-step pattern with a hip movement on the fourth beat, danced in a close, side-to-side style. Over time, it diversified into four styles:
+
+[cols="1",grid=all]
+!===
+a!
+*Dominican Bachata*
+
+The original. Footwork-focused and playful, in closed hold with quick steps and hip motion.
+
+a!
+*Bachata Moderna*
+
+Developed in Europe (notably Spain and France) in the 2000s, adding turns, spins, and partner work borrowed from salsa.
+
+a!
+*Bachata Sensual*
+
+Popularised by Daniel Desire and Judith Moreno around 2010, with body waves, close connection, and slow, fluid movement.
+
+a!
+*Bachata Fusion / Urban*
+
+Blends in tango, ballroom, zouk, and other styles.
+!===
+|
+image::bachata-dance.jpg[A couple dancing in close hold,width=100%]
+|===
+
+== Bachata Today
+
+[cols="2a,3a",frame=none,grid=none]
+|===
+|
+image::bachata-today.jpg[Couples dancing at a social,width=100%]
+|
+Bachata is danced worldwide and is a staple of social dance scenes, congresses, and festivals.
+
+[TIP]
+====
+In 2019, UNESCO recognised bachata as part of the Intangible Cultural Heritage of Humanity.
+====
+|===
+
+== Join the Journey
+_Modern Bachata for Beginners_
+
+[cols="3a,2a",frame=none,grid=none]
+|===
+|
+[cols="1,3",grid=rows,frame=none]
+!===
+! *Schedule* ! [days and time]
+! *Venue* ! [location]
+! *Contact / sign-up* ! [link or phone]
+!===
+|
+image::bachata-join.jpg[Three people dancing in a bright studio,width=100%]
+|===

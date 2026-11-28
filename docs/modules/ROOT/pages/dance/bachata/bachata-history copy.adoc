@@ -1,0 +1,81 @@
+= A Brief History of Bachata
+:author: Naresh Chaurasia
+:doctype: book
+:icons: font
+:revdate: {docdate}
+:revnumber: 1.0
+:revremark: First Edition
+:sectnumlevels:
+:sectnums:
+:source-highlighter: highlight.js
+:toc: right
+:toclevels:
+
+
+++++
+<style>
+.session-grid { display: flex; flex-direction: column; gap: 1.25rem; margin: 1.5rem 0; }
+.session-card { background: #fafafa; border: 1px solid #e0e0e0; border-radius: 10px; padding: 1rem 1.5rem; }
+.session-card h3 { margin: 0 0 0.5rem 0; font-size: 1.2rem; color: #d35400; }
+.session-tag { display: inline-block; background: #fef3e2; color: #e67e22; font-size: 0.8rem; font-weight: 600; padding: 0.15rem 0.6rem; border-radius: 4px; margin-bottom: 0.75rem; }
+.session-moves { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.session-move { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 0.3rem 0.75rem; font-size: 0.9rem; color: #333; white-space: nowrap; }
+.session-text { font-size: 0.95rem; line-height: 1.5; color: #444; margin: 0 0 0.75rem 0; }
+</style>
+++++
+
+##############################################
+
+== A Brief History of Bachata
+
+> From its humble beginnings in the Dominican Republic to a UNESCO-recognised global phenomenon -- the story of Bachata's rhythm, resilience, and evolution.
+
+++++
+<div class="session-grid">
+
+<div class="session-card">
+  <h3>Origins</h3>
+  <div class="session-tag">1960s &middot; Dominican Republic</div>
+  <p class="session-text">Bachata began in the poor, rural neighbourhoods of the Dominican Republic. It grew out of Latin American <i>bolero</i> and <i>son</i>, blended with local guitar traditions. Early bachata was music of heartbreak, longing, and everyday struggle, played by working-class musicians in small bars and <i>colmados</i>. The word "bachata" originally meant an informal party or gathering, not the music itself.</p>
+</div>
+
+<div class="session-card">
+  <h3>Stigma &amp; Survival</h3>
+  <div class="session-tag">1960s &ndash; 1980s</div>
+  <p class="session-text">Because of its lower-class roots and raw, emotional, often bawdy lyrics, bachata was looked down on by the Dominican elite and kept off mainstream radio and TV. Pioneers like Jos&eacute; Manuel Calder&oacute;n, Luis Segura, Leonardo Paniagua, and Blas Dur&aacute;n kept the genre alive.</p>
+</div>
+
+<div class="session-card">
+  <h3>Gaining Acceptance</h3>
+  <div class="session-tag">1980s &ndash; 1990s</div>
+  <p class="session-text">Radio play and cassette sales slowly widened the audience. Artists such as Luis Vargas and Antony Santos brought a more polished, upbeat sound.</p>
+</div>
+
+<div class="session-card">
+  <h3>Mainstream Breakthrough</h3>
+  <div class="session-tag">1990s &ndash; 2000s</div>
+  <p class="session-text">Juan Luis Guerra's 1990 album <i>Bachata Rosa</i> won a Grammy and brought the genre international attention. In the 2000s, Aventura (Bronx, New York) fused bachata with R&amp;B and hip-hop, launching <i>urban bachata</i>. Its lead singer Romeo Santos became the genre's biggest global star, followed by Xtreme and Prince Royce.</p>
+</div>
+
+<div class="session-card">
+  <h3>The Dance Evolves</h3>
+  <div class="session-tag">Styles &amp; Variations</div>
+  <p class="session-text">The original dance was simple: a basic four-step pattern with a hip movement on the fourth beat, danced in a close, side-to-side style. Over time, it diversified:</p>
+  <div class="session-moves">
+    <span class="session-move"><b>Dominican Bachata</b>: the original; footwork-focused and playful, in closed hold with quick steps and hip motion</span>
+    <span class="session-move"><b>Bachata Moderna</b>: developed in Europe (notably Spain and France) in the 2000s, adding turns, spins, and partner work borrowed from salsa</span>
+    <span class="session-move"><b>Bachata Sensual</b>: popularised by Daniel Desire and Judith Moreno around 2010, with body waves, close connection, and slow, fluid movement</span>
+    <span class="session-move"><b>Bachata Fusion / Urban</b>: blends in tango, ballroom, zouk, and other styles</span>
+  </div>
+</div>
+
+<div class="session-card">
+  <h3>Today</h3>
+  <div class="session-tag">Present Day</div>
+  <p class="session-text">Bachata is danced worldwide and is a staple of social dance scenes, congresses, and festivals. In 2019, UNESCO recognised it as part of the Intangible Cultural Heritage of Humanity.</p>
+</div>
+
+</div>
+++++
+
+##############################################
