@@ -1,0 +1,75 @@
+= Partner Work & Styling
+:author: Naresh Chaurasia
+:doctype: book
+:icons: font
+:revdate: {docdate}
+:revnumber: 1.0
+:revremark: First Edition
+:sectnums:
+:source-highlighter: highlight.js
+:toc: right
+:toclevels: 2
+
+++++
+<style>
+.tips-grid { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
+.tip-card { flex: 1 1 200px; background: linear-gradient(135deg, #fef9f0, #fff4e6); border-left: 4px solid #e67e22; border-radius: 8px; padding: 1rem 1.2rem; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.tip-icon { font-size: 1.6rem; margin-bottom: 0.4rem; }
+.tip-text { font-size: 0.9rem; line-height: 1.4; color: #444; }
+.session-grid { display: flex; flex-direction: column; gap: 1.25rem; margin: 1.5rem 0; }
+.session-card { background: #fafafa; border: 1px solid #e0e0e0; border-radius: 10px; padding: 1rem 1.5rem; }
+.session-card h3 { margin: 0 0 0.5rem 0; font-size: 1.2rem; color: #d35400; }
+.session-tag { display: inline-block; background: #fef3e2; color: #e67e22; font-size: 0.8rem; font-weight: 600; padding: 0.15rem 0.6rem; border-radius: 4px; margin-bottom: 0.75rem; }
+.session-moves { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.session-move { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 0.3rem 0.75rem; font-size: 0.9rem; color: #333; white-space: nowrap; }
+</style>
+++++
+
+== Partner Work & Combinations
+
+++++
+<div class="session-grid">
+
+<div class="session-card">
+  <h3>Foundations &amp; Partner Basics</h3>
+  <div class="session-tag">Basics</div>
+  <div class="session-moves">
+    <span class="session-move">In-Place Basic</span>
+    <span class="session-move">Step and Touch / 1 Tap, 2 Tap</span>
+    <span class="session-move">Hips</span>
+    <span class="session-move">Partner Side Basic</span>
+    <span class="session-move">Partner Front Basic</span>
+    <span class="session-move">Partner In-Place Basic</span>
+    <span class="session-move">Partner Turns</span>
+  </div>
+</div>
+
+<div class="session-card">
+  <h3>Turns, Wraps &amp; Pretzel</h3>
+  <div class="session-tag">Combinations</div>
+  <div class="session-moves">
+    <span class="session-move">Prep</span>
+    <span class="session-move">Cross-Handed Hammerlock</span>
+    <span class="session-move">Pretzel</span>
+    <span class="session-move">Change Direction</span>
+    <span class="session-move">Pretzel Exit (Interrupt &amp; Turn)</span>
+    <span class="session-move">Hand Flick</span>
+  </div>
+</div>
+
+<div class="session-card">
+  <h3>Styling, Flicks &amp; Dips</h3>
+  <div class="session-tag">Styling &amp; Accents</div>
+  <div class="session-moves">
+    <span class="session-move">Partner Peacock</span>
+    <span class="session-move">Dip</span>
+    <span class="session-move">Tango</span>
+    <span class="session-move">Circular Flicks</span>
+    <span class="session-move">Side Flicks</span>
+    <span class="session-move">Vertical Flicks</span>
+    <span class="session-move">Back Flicks</span>
+  </div>
+</div>
+
+</div>
+++++

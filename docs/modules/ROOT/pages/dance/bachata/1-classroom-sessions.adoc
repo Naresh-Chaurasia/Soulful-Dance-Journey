@@ -92,7 +92,7 @@
   <div class="session-moves">
     <span class="session-move">Switching Places</span>
     <span class="session-move">Neck Roll</span>
-    <span class="session-move">Hip Roll</span>
+    <span class="session-move">Hip Roll !!!</span>
   </div>
 </div>
 
@@ -103,7 +103,7 @@
   <div class="session-moves">
     <span class="session-move">Leader Inside Turns</span>
     <span class="session-move">Leader Hammerlock</span>
-    <span class="session-move">Madrid Step</span>
+    <span class="session-move">Madrid Step !!!</span>
   </div>
 </div>
 
@@ -159,39 +159,3 @@
 
 </div>
 ++++
-
-##############################################
-
-== Classroom Shines
-
-++++
-
-<div class="session-grid">
-
-<div class="session-card">
-  <h3>Basic Shines</h3>
-  <div class="session-tag">Basics</div>
-  <div class="session-moves">
-    <span class="session-move">Side and Front Basic</span>
-    <span class="session-move">In Place Basic</span>
-    <span class="session-move">Side Tap</span>
-    <span class="session-move">Sweep at 2 & 5</span>
-    <span class="session-move">Inside Turns</span>
-    <span class="session-move">Box Step</span>
-  </div>
-</div>
-
-<div class="session-card">
-  <h3>Improvers Shines</h3>
-  <div class="session-tag">Improvers</div>
-  <div class="session-moves">
-    <span class="session-move">Tap Tap on 4, 8</span>
-    <span class="session-move">Heel Toe on 4, 8 (Side and Front Basic)</span>
-    <span class="session-move">Cha Cha Cha</span>
-    <span class="session-move">Madrid Step</span>
-  </div>
-</div>
-
-</div>
-++++
-
